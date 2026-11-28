@@ -1,5 +1,58 @@
 {
   "version": 1,
   "policy": "verified-weekly-result-v1",
-  "records": []
+  "records": [
+    {
+      "round": 1249,
+      "actual": [
+        2,
+        11,
+        16,
+        25,
+        34,
+        35
+      ],
+      "verifiedAt": "2026-11-28T20:13:48.665Z",
+      "provenance": "verified-weekly-result-v1"
+    },
+    {
+      "round": 1250,
+      "actual": [
+        1,
+        5,
+        18,
+        23,
+        27,
+        28
+      ],
+      "verifiedAt": "2026-11-28T20:13:49.140Z",
+      "provenance": "verified-weekly-result-v1"
+    },
+    {
+      "round": 1251,
+      "actual": [
+        14,
+        18,
+        19,
+        29,
+        40,
+        45
+      ],
+      "verifiedAt": "2026-11-28T20:13:49.611Z",
+      "provenance": "verified-weekly-result-v1"
+    },
+    {
+      "round": 1252,
+      "actual": [
+        9,
+        19,
+        23,
+        28,
+        33,
+        44
+      ],
+      "verifiedAt": "2026-11-28T20:13:50.064Z",
+      "provenance": "verified-weekly-result-v1"
+    }
+  ]
 }

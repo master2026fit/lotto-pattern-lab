@@ -1,4 +1,481 @@
 {
   "version": 1,
-  "records": []
+  "records": [
+    {
+      "round": 1249,
+      "sourceRound": 1248,
+      "predrawAt": "2026-11-04T09:20:07.476Z",
+      "generatedAt": "2026-11-28T20:13:48.665Z",
+      "actual": [
+        2,
+        11,
+        16,
+        25,
+        34,
+        35
+      ],
+      "bonus": 14,
+      "candidateCount": 33,
+      "selectedHit": [
+        25,
+        34,
+        35
+      ],
+      "missed": [
+        2,
+        11,
+        16
+      ],
+      "axes": [
+        {
+          "key": "neighbor1",
+          "label": "직전 회차 ±1 이웃수 존재",
+          "total": 10,
+          "hits": 1,
+          "misses": 9,
+          "escaped": 5
+        },
+        {
+          "key": "neighbor2",
+          "label": "직전 회차 ±2 이웃수 존재",
+          "total": 11,
+          "hits": 3,
+          "misses": 8,
+          "escaped": 3
+        },
+        {
+          "key": "ending",
+          "label": "직전 회차 다른 같은 끝수 존재",
+          "total": 15,
+          "hits": 2,
+          "misses": 13,
+          "escaped": 4
+        },
+        {
+          "key": "bonus",
+          "label": "직전 회차 보너스가 해당 번호",
+          "total": 1,
+          "hits": 0,
+          "misses": 1,
+          "escaped": 6
+        },
+        {
+          "key": "carry",
+          "label": "직전 회차 해당 번호 본번호 출현",
+          "total": 6,
+          "hits": 1,
+          "misses": 5,
+          "escaped": 5
+        },
+        {
+          "key": "miss5",
+          "label": "최근 5회 해당 번호 미출현 중",
+          "total": 23,
+          "hits": 3,
+          "misses": 20,
+          "escaped": 3
+        },
+        {
+          "key": "neighborTwice",
+          "label": "직전 3회 중 ±1 이웃수 2회 이상",
+          "total": 9,
+          "hits": 0,
+          "misses": 9,
+          "escaped": 6
+        },
+        {
+          "key": "sameSlot",
+          "label": "해당 번호 최근 두 번 같은 자리",
+          "total": 16,
+          "hits": 4,
+          "misses": 12,
+          "escaped": 2
+        },
+        {
+          "key": "fixedCycle",
+          "label": "4단계 이상 고정 회차간격",
+          "total": 5,
+          "hits": 1,
+          "misses": 4,
+          "escaped": 5
+        },
+        {
+          "key": "diagonal",
+          "label": "4단계 이상 사선 연결",
+          "total": 30,
+          "hits": 3,
+          "misses": 27,
+          "escaped": 3
+        },
+        {
+          "key": "context2plus",
+          "label": "직전 상황 2개 이상 교집합",
+          "total": 28,
+          "hits": 4,
+          "misses": 24,
+          "escaped": 2
+        }
+      ],
+      "png": "./data/recaps/1249.png",
+      "svg": "./data/recaps/1249.svg",
+      "provenance": "predraw-snapshot-and-online-draw"
+    },
+    {
+      "round": 1250,
+      "sourceRound": 1249,
+      "predrawAt": "2026-11-13T03:56:29.263Z",
+      "generatedAt": "2026-11-28T20:13:49.140Z",
+      "actual": [
+        1,
+        5,
+        18,
+        23,
+        27,
+        28
+      ],
+      "bonus": 8,
+      "candidateCount": 26,
+      "selectedHit": [
+        1,
+        5,
+        18,
+        27,
+        28
+      ],
+      "missed": [
+        23
+      ],
+      "axes": [
+        {
+          "key": "neighbor1",
+          "label": "직전 회차 ±1 이웃수 존재",
+          "total": 12,
+          "hits": 1,
+          "misses": 11,
+          "escaped": 5
+        },
+        {
+          "key": "neighbor2",
+          "label": "직전 회차 ±2 이웃수 존재",
+          "total": 11,
+          "hits": 3,
+          "misses": 8,
+          "escaped": 3
+        },
+        {
+          "key": "ending",
+          "label": "직전 회차 다른 같은 끝수 존재",
+          "total": 20,
+          "hits": 2,
+          "misses": 18,
+          "escaped": 4
+        },
+        {
+          "key": "bonus",
+          "label": "직전 회차 보너스가 해당 번호",
+          "total": 1,
+          "hits": 0,
+          "misses": 1,
+          "escaped": 6
+        },
+        {
+          "key": "carry",
+          "label": "직전 회차 해당 번호 본번호 출현",
+          "total": 6,
+          "hits": 0,
+          "misses": 6,
+          "escaped": 6
+        },
+        {
+          "key": "miss5",
+          "label": "최근 5회 해당 번호 미출현 중",
+          "total": 23,
+          "hits": 1,
+          "misses": 22,
+          "escaped": 5
+        },
+        {
+          "key": "neighborTwice",
+          "label": "직전 3회 중 ±1 이웃수 2회 이상",
+          "total": 6,
+          "hits": 0,
+          "misses": 6,
+          "escaped": 6
+        },
+        {
+          "key": "sameSlot",
+          "label": "해당 번호 최근 두 번 같은 자리",
+          "total": 14,
+          "hits": 1,
+          "misses": 13,
+          "escaped": 5
+        },
+        {
+          "key": "fixedCycle",
+          "label": "4단계 이상 고정 회차간격",
+          "total": 4,
+          "hits": 1,
+          "misses": 3,
+          "escaped": 5
+        },
+        {
+          "key": "diagonal",
+          "label": "4단계 이상 사선 연결",
+          "total": 23,
+          "hits": 4,
+          "misses": 19,
+          "escaped": 2
+        },
+        {
+          "key": "context2plus",
+          "label": "직전 상황 2개 이상 교집합",
+          "total": 29,
+          "hits": 1,
+          "misses": 28,
+          "escaped": 5
+        }
+      ],
+      "png": "./data/recaps/1250.png",
+      "svg": "./data/recaps/1250.svg",
+      "provenance": "predraw-snapshot-and-online-draw"
+    },
+    {
+      "round": 1251,
+      "sourceRound": 1250,
+      "predrawAt": "2026-11-20T11:26:13.686Z",
+      "generatedAt": "2026-11-28T20:13:49.611Z",
+      "actual": [
+        14,
+        18,
+        19,
+        29,
+        40,
+        45
+      ],
+      "bonus": 1,
+      "candidateCount": 25,
+      "selectedHit": [
+        18
+      ],
+      "missed": [
+        14,
+        19,
+        29,
+        40,
+        45
+      ],
+      "axes": [
+        {
+          "key": "neighbor1",
+          "label": "직전 회차 ±1 이웃수 존재",
+          "total": 11,
+          "hits": 2,
+          "misses": 9,
+          "escaped": 4
+        },
+        {
+          "key": "neighbor2",
+          "label": "직전 회차 ±2 이웃수 존재",
+          "total": 9,
+          "hits": 1,
+          "misses": 8,
+          "escaped": 5
+        },
+        {
+          "key": "ending",
+          "label": "직전 회차 다른 같은 끝수 존재",
+          "total": 19,
+          "hits": 2,
+          "misses": 17,
+          "escaped": 4
+        },
+        {
+          "key": "bonus",
+          "label": "직전 회차 보너스가 해당 번호",
+          "total": 1,
+          "hits": 0,
+          "misses": 1,
+          "escaped": 6
+        },
+        {
+          "key": "carry",
+          "label": "직전 회차 해당 번호 본번호 출현",
+          "total": 6,
+          "hits": 1,
+          "misses": 5,
+          "escaped": 5
+        },
+        {
+          "key": "miss5",
+          "label": "최근 5회 해당 번호 미출현 중",
+          "total": 24,
+          "hits": 3,
+          "misses": 21,
+          "escaped": 3
+        },
+        {
+          "key": "neighborTwice",
+          "label": "직전 3회 중 ±1 이웃수 2회 이상",
+          "total": 7,
+          "hits": 1,
+          "misses": 6,
+          "escaped": 5
+        },
+        {
+          "key": "sameSlot",
+          "label": "해당 번호 최근 두 번 같은 자리",
+          "total": 16,
+          "hits": 3,
+          "misses": 13,
+          "escaped": 3
+        },
+        {
+          "key": "fixedCycle",
+          "label": "4단계 이상 고정 회차간격",
+          "total": 5,
+          "hits": 0,
+          "misses": 5,
+          "escaped": 6
+        },
+        {
+          "key": "diagonal",
+          "label": "4단계 이상 사선 연결",
+          "total": 25,
+          "hits": 1,
+          "misses": 24,
+          "escaped": 5
+        },
+        {
+          "key": "context2plus",
+          "label": "직전 상황 2개 이상 교집합",
+          "total": 32,
+          "hits": 5,
+          "misses": 27,
+          "escaped": 1
+        }
+      ],
+      "png": "./data/recaps/1251.png",
+      "svg": "./data/recaps/1251.svg",
+      "provenance": "predraw-snapshot-and-online-draw"
+    },
+    {
+      "round": 1252,
+      "sourceRound": 1251,
+      "predrawAt": "2026-11-21T13:26:06.721Z",
+      "generatedAt": "2026-11-28T20:13:50.064Z",
+      "actual": [
+        9,
+        19,
+        23,
+        28,
+        33,
+        44
+      ],
+      "bonus": 43,
+      "candidateCount": 30,
+      "selectedHit": [
+        9,
+        19,
+        23,
+        28,
+        44
+      ],
+      "missed": [
+        33
+      ],
+      "axes": [
+        {
+          "key": "neighbor1",
+          "label": "직전 회차 ±1 이웃수 존재",
+          "total": 11,
+          "hits": 3,
+          "misses": 8,
+          "escaped": 3
+        },
+        {
+          "key": "neighbor2",
+          "label": "직전 회차 ±2 이웃수 존재",
+          "total": 10,
+          "hits": 0,
+          "misses": 10,
+          "escaped": 6
+        },
+        {
+          "key": "ending",
+          "label": "직전 회차 다른 같은 끝수 존재",
+          "total": 18,
+          "hits": 4,
+          "misses": 14,
+          "escaped": 2
+        },
+        {
+          "key": "bonus",
+          "label": "직전 회차 보너스가 해당 번호",
+          "total": 1,
+          "hits": 0,
+          "misses": 1,
+          "escaped": 6
+        },
+        {
+          "key": "carry",
+          "label": "직전 회차 해당 번호 본번호 출현",
+          "total": 6,
+          "hits": 1,
+          "misses": 5,
+          "escaped": 5
+        },
+        {
+          "key": "miss5",
+          "label": "최근 5회 해당 번호 미출현 중",
+          "total": 22,
+          "hits": 3,
+          "misses": 19,
+          "escaped": 3
+        },
+        {
+          "key": "neighborTwice",
+          "label": "직전 3회 중 ±1 이웃수 2회 이상",
+          "total": 6,
+          "hits": 2,
+          "misses": 4,
+          "escaped": 4
+        },
+        {
+          "key": "sameSlot",
+          "label": "해당 번호 최근 두 번 같은 자리",
+          "total": 16,
+          "hits": 4,
+          "misses": 12,
+          "escaped": 2
+        },
+        {
+          "key": "fixedCycle",
+          "label": "4단계 이상 고정 회차간격",
+          "total": 3,
+          "hits": 1,
+          "misses": 2,
+          "escaped": 5
+        },
+        {
+          "key": "diagonal",
+          "label": "4단계 이상 사선 연결",
+          "total": 29,
+          "hits": 4,
+          "misses": 25,
+          "escaped": 2
+        },
+        {
+          "key": "context2plus",
+          "label": "직전 상황 2개 이상 교집합",
+          "total": 29,
+          "hits": 5,
+          "misses": 24,
+          "escaped": 1
+        }
+      ],
+      "png": "./data/recaps/1252.png",
+      "svg": "./data/recaps/1252.svg",
+      "provenance": "predraw-snapshot-and-online-draw"
+    }
+  ]
 }
