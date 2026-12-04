@@ -261,6 +261,276 @@
           "allSixRemainRandom": 0.40056463672459136
         }
       ]
+    },
+    {
+      "version": 1,
+      "policy": "two-period-below-base-overlap-2-3-v1",
+      "round": 1253,
+      "sourceRound": 1252,
+      "createdAt": "2026-12-04T13:46:35.030Z",
+      "predrawScanAt": "2026-11-28T14:07:43.419Z",
+      "weakSignals": [
+        {
+          "key": "neighbor1",
+          "label": "직전 회차 ±1 이웃수 존재",
+          "earlySelected": 11082,
+          "earlyHits": 1461,
+          "lateSelected": 2783,
+          "lateHits": 341,
+          "lateAdjustedP": 0.64527088
+        },
+        {
+          "key": "neighbor2",
+          "label": "직전 회차 ±2 이웃수 존재",
+          "earlySelected": 10832,
+          "earlyHits": 1430,
+          "lateSelected": 2730,
+          "lateHits": 354,
+          "lateAdjustedP": 1
+        },
+        {
+          "key": "neighborTwice",
+          "label": "직전 3회 중 ±1 이웃수 2회 이상",
+          "earlySelected": 7033,
+          "earlyHits": 899,
+          "lateSelected": 1701,
+          "lateHits": 216,
+          "lateAdjustedP": 1
+        },
+        {
+          "key": "context2plus",
+          "label": "직전 상황 2개 이상 교집합",
+          "earlySelected": 30621,
+          "earlyHits": 4068,
+          "lateSelected": 7706,
+          "lateHits": 1005,
+          "lateAdjustedP": 1
+        }
+      ],
+      "significantSignals": [],
+      "variants": [
+        {
+          "overlap": 2,
+          "candidates": [
+            {
+              "n": 17,
+              "signals": [
+                "neighbor2",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 18,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 20,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 22,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 24,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 27,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 29,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 7,
+              "signals": [
+                "neighbor2",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 8,
+              "signals": [
+                "neighbor1",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 10,
+              "signals": [
+                "neighbor1",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 19,
+              "signals": [
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 21,
+              "signals": [
+                "neighbor2",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 26,
+              "signals": [
+                "neighbor2",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 28,
+              "signals": [
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 30,
+              "signals": [
+                "neighbor2",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 31,
+              "signals": [
+                "neighbor2",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 32,
+              "signals": [
+                "neighbor1",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 34,
+              "signals": [
+                "neighbor1",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 43,
+              "signals": [
+                "neighbor1",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 45,
+              "signals": [
+                "neighbor1",
+                "context2plus"
+              ]
+            }
+          ],
+          "count": 20,
+          "remaining": 25,
+          "expectedExcludedHits": 2.6666666666666665,
+          "allSixRemainRandom": 0.021743240688220835
+        },
+        {
+          "overlap": 3,
+          "candidates": [
+            {
+              "n": 17,
+              "signals": [
+                "neighbor2",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 18,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 20,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 22,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 24,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 27,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            },
+            {
+              "n": 29,
+              "signals": [
+                "neighbor1",
+                "neighborTwice",
+                "context2plus"
+              ]
+            }
+          ],
+          "count": 7,
+          "remaining": 38,
+          "expectedExcludedHits": 0.9333333333333333,
+          "allSixRemainRandom": 0.33893930799773114
+        }
+      ]
     }
   ]
 }
