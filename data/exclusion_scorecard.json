@@ -2,22 +2,22 @@
   "version": 1,
   "policy": "prospective-exclusion-shadow-only-v1",
   "minimumRoundsForInterpretation": 30,
-  "verifiedRounds": 1,
-  "lastReviewedRound": 1249,
-  "generatedFrom": "2026-11-28T20:13:48.665Z",
+  "verifiedRounds": 2,
+  "lastReviewedRound": 1253,
+  "generatedFrom": "2026-12-21T05:47:24.228Z",
   "benchmark": "matched-size hypergeometric lower tail; Holm correction for 2 preregistered overlaps",
   "rows": [
     {
       "overlap": 2,
-      "verifiedRounds": 1,
-      "excluded": 20,
-      "excludedWinningNumbers": 2,
-      "randomExpectedExcludedWinners": 2.666667,
-      "delta": -0.666667,
+      "verifiedRounds": 2,
+      "excluded": 40,
+      "excludedWinningNumbers": 4,
+      "randomExpectedExcludedWinners": 5.333333,
+      "delta": -1.333333,
       "fullySurvivedRounds": 0,
-      "randomExpectedFullySurvivedRounds": 0.021743,
-      "pFewer": 0.4472895227291144,
-      "pFewerAdjusted": 0.8011292734491827,
+      "randomExpectedFullySurvivedRounds": 0.043486,
+      "pFewer": 0.3058201743229121,
+      "pFewerAdjusted": 0.6116403486458242,
       "verdict": "표본 부족",
       "rounds": [
         {
@@ -29,20 +29,30 @@
           ],
           "survived": 4,
           "fullySurvived": false
+        },
+        {
+          "round": 1253,
+          "excluded": 20,
+          "excludedWinners": [
+            20,
+            32
+          ],
+          "survived": 4,
+          "fullySurvived": false
         }
       ]
     },
     {
       "overlap": 3,
-      "verifiedRounds": 1,
-      "excluded": 6,
-      "excludedWinningNumbers": 0,
-      "randomExpectedExcludedWinners": 0.8,
-      "delta": -0.8,
+      "verifiedRounds": 2,
+      "excluded": 13,
+      "excludedWinningNumbers": 1,
+      "randomExpectedExcludedWinners": 1.733333,
+      "delta": -0.733333,
       "fullySurvivedRounds": 1,
-      "randomExpectedFullySurvivedRounds": 0.400565,
-      "pFewer": 0.40056463672459136,
-      "pFewerAdjusted": 0.8011292734491827,
+      "randomExpectedFullySurvivedRounds": 0.739504,
+      "pFewer": 0.4523149935070194,
+      "pFewerAdjusted": 0.6116403486458242,
       "verdict": "표본 부족",
       "rounds": [
         {
@@ -51,6 +61,15 @@
           "excludedWinners": [],
           "survived": 6,
           "fullySurvived": true
+        },
+        {
+          "round": 1253,
+          "excluded": 7,
+          "excludedWinners": [
+            20
+          ],
+          "survived": 5,
+          "fullySurvived": false
         }
       ]
     }

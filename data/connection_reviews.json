@@ -53,6 +53,45 @@
       ],
       "verifiedAt": "2026-11-28T20:13:50.064Z",
       "provenance": "verified-weekly-result-v1"
+    },
+    {
+      "round": 1253,
+      "actual": [
+        6,
+        12,
+        16,
+        20,
+        32,
+        41
+      ],
+      "verifiedAt": "2026-12-21T05:47:24.228Z",
+      "provenance": "verified-weekly-result-v1"
+    },
+    {
+      "round": 1254,
+      "actual": [
+        24,
+        33,
+        36,
+        39,
+        41,
+        43
+      ],
+      "verifiedAt": "2026-12-21T05:47:24.570Z",
+      "provenance": "verified-weekly-result-v1"
+    },
+    {
+      "round": 1255,
+      "actual": [
+        4,
+        14,
+        16,
+        23,
+        31,
+        45
+      ],
+      "verifiedAt": "2026-12-21T05:47:24.898Z",
+      "provenance": "verified-weekly-result-v1"
     }
   ]
 }
